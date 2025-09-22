@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agregar Libro</title>
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="agregar-libro.css">
+</head>
+<body>
+
+    <div id="nav-placeholder"></div>
+
+    <div class="container">
+        <h1>Agregar nuevo libro</h1>
+        <form id="addBookForm">
+            <div class="input-group">
+                <label for="title">Título del libro:</label>
+                <input type="text" id="title" name="title" required>
+            </div>
+            <div class="input-group">
+                <label for="state">Estado:</label>
+                <select id="state" name="state">
+                    <option value="Disponible">Disponible</option>
+                    <option value="Prestado">Prestado</option>
+                </select>
+            </div>
+            <button type="submit">Agregar libro</button>
+        </form>
+    </div>
+
+    <script src="nav.js"></script>
+    <script src="agregar-libro.js"></script>
+</body>
+</html>

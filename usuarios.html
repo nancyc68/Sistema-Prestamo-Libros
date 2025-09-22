@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionar Usuarios</title>
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="usuarios.css">
+</head>
+<body>
+
+    <div id="nav-placeholder"></div>
+    <div class="container">
+        <h1>Gestionar usuarios</h1>
+        <div class="search-container">
+            <label for="searchInput">Buscar:</label>
+            <input type="text" id="searchInput" placeholder="Buscar por ID o nombre...">
+        </div>
+        
+        <table id="userTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+
+        <div class="button-group">
+            <button id="revokeBtn">Derogar</button>
+            <button id="addBtn">Agregar usuario</button>
+        </div>
+    </div>
+
+    <script src="nav.js"></script>
+    <script src="usuarios.js"></script>
+</body>
+</html>

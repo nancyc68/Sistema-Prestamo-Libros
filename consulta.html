@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Libros</title>
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="consulta.css">
+</head>
+<body>
+
+    <div id="nav-placeholder"></div>
+    <div class="container">
+        <h1>Consultar disponibilidad de libros</h1>
+        <div class="search-container">
+            <label for="searchInput">Buscar:</label>
+            <input type="text" id="searchInput" placeholder="Buscar por título...">
+        </div>
+        
+        <table id="booksTable">
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </div>
+
+    <script src="nav.js"></script>
+    <script src="consulta.js"></script>
+</body>
+</html>
