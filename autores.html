@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestinar Autores</title>
+    <link rel="stylesheet" href="src/css/nav.css">
+    <link rel="stylesheet" href="src/css/usuarios.css">
+</head>
+
+<body>
+
+    <div id="nav-placeholder"></div>
+    <div class="container">
+        <h1>Gestionar Autores</h1>
+        <div class="search-container">
+            <label for="searchInput">Buscar:</label>
+            <input type="text" id="searchInput" placeholder="Buscar por ID o nombre...">
+        </div>
+
+        <table id="userTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+
+        <div class="button-group">
+            <button id="addBtn">Agregar Autor</button>
+        </div>
+    </div>
+
+    <script src="src/ts/nav.ts"></script>
+    <script src="src/ts/usuarios.ts"></script>
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Géneros</title>
+    <link rel="stylesheet" href="src/css/nav.css">
+    <link rel="stylesheet" href="src/css/generos.css">
+    <link rel="stylesheet" href="src/css/agregar-libro.css">
+</head>
+
+<body>
+
+    <div id="nav-placeholder"></div>
+
+    <div class="container">
+        <h1>Agregar Nuevo Género</h1>
+        <form id="addBookForm">
+            <div class="input-group">
+                <label for="title">Nombre del Género:</label>
+                <input type="text" id="title" name="title" required>
+            </div>
+            <button type="submit">Agregar Género</button>
+        </form>
+
+        <table id="bookTable" style="margin-top: 20px;">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="src/ts/nav.ts"></script>
+    <script src="js/agregar-libro.js"></script>
+</body>
+
+</html>

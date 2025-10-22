@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Biblioteca</title>
+    <link rel="stylesheet" href="src/css/login.css" />
+</head>
+
+<body>
+    <div class="login-container">
+        <img src="public/img/oso.png" alt="" class="logo">
+        <h1>Bienvenido</h1>
+        <form id="register-form">
+            <div class="input-group">
+                <label>Nombre:</label>
+                <input type="text" id="first_name" name="first_name" placeholder="Nombre" required>
+            </div>
+            <div class="input-group">
+                <label>Apellido:</label>
+                <input type="text" id="last_name" name="last_name" placeholder="Apellido" required>
+            </div>
+            <div class="input-group">
+                <label>Matricula</label>
+                <input type="text" id="matricula" name="matricula" placeholder="Matricula" required>
+            </div>
+            <div class="input-group">
+                <label>Correo Electrónico:</label>
+                <input type="text" id="email" name="username" placeholder="Correo Electrónico" required>
+            </div>
+            <div class="input-group">
+                <label>Contraseña:</label>
+                <input type="password" id="password" name="password" placeholder="Contraseña" required>
+
+                <input type="hidden" id="role_id" value="2" />
+            </div>
+            <button name="submit" type="submit">Registrarse</button>
+        </form>
+        <div style="margin-top: 15px;">
+            <a href="/index.html">Tienes una cuenta? Inicia Sesión Aqui!</a>
+        </div>
+    </div>
+    <script type="module" src="src/ts/signUp.ts"></script>
+</body>
+
+</html>

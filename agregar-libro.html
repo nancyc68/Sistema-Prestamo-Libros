@@ -19,13 +19,20 @@
             <div class="input-group">
                 <label for="title">Título del libro:</label>
                 <input type="text" id="title" name="title" required>
+                <label for="title">ISBN</label>
+                <input type="text" id="title" name="title" required>
             </div>
             <div class="input-group">
-                <label for="state">Estado:</label>
-                <select id="state" name="state">
-                    <option value="Disponible">Disponible</option>
-                    <option value="Prestado">Prestado</option>
+                <label for="autor">Autor</label>
+                <select id="autor" name="autor">
+                    <!--Iterar con backend-->
                 </select>
+                <label for="gener">Género</label>
+                <select id="genero" name="genero">
+                    <!--Iterar con backend-->
+                </select>
+                <label for="fecha_pub">Fecha de Publicación</label>
+                <input type="date" id="fecha_pub" name="fecha_pub" required>
             </div>
             <button type="submit">Agregar libro</button>
         </form>

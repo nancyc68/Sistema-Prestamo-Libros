@@ -1,5 +1,6 @@
 .main-nav {
-    background-color: #2D723B; /* Verde del logo */
+    background-color: #2D723B;
+    /* Verde del logo */
     padding: 10px 20px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
@@ -10,11 +11,12 @@
     padding: 0;
     display: flex;
     justify-content: center;
-    gap: 20px;
+    gap: 10px;
 }
 
 .main-nav li {
     display: inline-block;
+    font-size: 15px;
 }
 
 .main-nav a {
@@ -27,5 +29,6 @@
 }
 
 .main-nav a:hover {
-    background-color: #1A4D29; /* Verde más oscuro al pasar el mouse */
+    background-color: #1A4D29;
+    /* Verde más oscuro al pasar el mouse */
 }
